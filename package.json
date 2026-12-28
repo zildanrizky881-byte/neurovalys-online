@@ -1,0 +1,10 @@
+{
+  "name": "neurovalys-online",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "start": "node server-online.mjs" },
+  "dependencies": {
+    "ytmusic-api": "^5.0.0",
+    "@distube/ytdl-core": "^5.0.0"
+  }
+}
